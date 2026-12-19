@@ -4,6 +4,7 @@ Cybersecurity Student · Aspiring SOC Analyst · VAPT Learner · Blue Team Build
 I detect things, break things, secure things, and document it all here.
 
 [LinkedIn](https://www.linkedin.com/in/ashmit-krishna-b0a793333)
+[TryHackMe](https://tryhackme.com/p/ashmitkrishna150?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=e15e6b248062&utm_source=copy&share_date=2026-12-19&sharerId=6a180bc27afec71bd954cb69)
 
 ## At a glance
 - **Studying:** B.Tech CSE (Data Science), JSS Academy of Technical Education, Noida (2024–2028)
